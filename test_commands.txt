@@ -1,0 +1,10 @@
+help
+list
+stats
+cities
+info TRK-001
+dispatch TRK-003 Miami
+route TRK-001 New York Los Angeles
+nearest Seattle
+distance Chicago Miami
+quit
